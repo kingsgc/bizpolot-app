@@ -1,0 +1,2 @@
+# Assets
+merchant.webp is an original generated illustrative editorial photograph for BizPilot; no identity or real customer claim. Inter fonts distributed with included OFL license. Icons are simple original inline path constructions for web; Expo Ionicons via package for mobile. App marks are custom drawn. No protected third-party brand assets are used. Paystack name is used only to describe integration. The BizPilot brand is provisional; verify trademark/domain/package availability before launch.
